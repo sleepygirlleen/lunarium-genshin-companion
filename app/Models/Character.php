@@ -3,7 +3,6 @@
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Facades\Storage;
 
 class Character extends Model
 {
@@ -15,6 +14,7 @@ class Character extends Model
         'weapon',
         'faction',
         'avatar',
+        'splash_art_url',
     ];
 
     protected $append = [
@@ -23,7 +23,7 @@ class Character extends Model
 
     public function getAvatarUrlAttribute()
     {
-        return $this->avatar ? asset('storage/' . $this->avatar) : null;
+        return $this->avatar ? asset('storage/'.$this->avatar) : null;
     }
 
     public function weapons()
