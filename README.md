@@ -1,71 +1,127 @@
-<<<<<<< HEAD
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🌙 Lunarium — Genshin Impact Companion
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+**Explore Teyvat, Play, and Discover.**
 
-## About Laravel
+Lunarium is a fan-made Genshin Impact companion website designed to help players explore character information and enjoy casual mini-games inspired by the world of Teyvat.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## ✨ Overview
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+Lunarium aims to provide a simple and enjoyable platform for Genshin Impact players. It combines a character database with interactive gaming experiences in one place.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🎮 Features
 
-## Learning Laravel
+### Character Database
+- Browse Genshin Impact characters.
+- View character details and information.
+- Explore characters based on their attributes, such as element, nation, weapon, and rarity.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+### Casual Mini-Games
+*Planned and under development.*
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+- **Who's That Character?** — Guess the character based on images or clues.
+- **Element Quiz** — Test your knowledge of character elements.
+- **Character Memory** — Challenge your memory by matching character cards.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+### User Account
+*Planned and under development.*
 
-## Laravel Sponsors
+- User registration and authentication.
+- Personal game statistics.
+- Game history and leaderboard.
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## 🛠️ Tech Stack
 
-### Premium Partners
+Lunarium is developed using:
 
-- **[Vehikl](https://vehikl.com/)**
-- **[Tighten Co.](https://tighten.co)**
-- **[WebReinvent](https://webreinvent.com/)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel/)**
-- **[Cyber-Duck](https://cyber-duck.co.uk)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Jump24](https://jump24.co.uk)**
-- **[Redberry](https://redberry.international/laravel/)**
-- **[Active Logic](https://activelogic.com)**
-- **[byte5](https://byte5.de)**
-- **[OP.GG](https://op.gg)**
+- **Backend:** Laravel (PHP)
+- **Database:** MySQL
+- **Frontend:** Blade Templates, Tailwind CSS
+- **Interactivity:** JavaScript
 
-## Contributing
+## 🚀 Installation
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+Follow these steps to run Lunarium locally.
 
-## Code of Conduct
+### Prerequisites
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+Make sure you have installed:
 
-## Security Vulnerabilities
+- PHP
+- Composer
+- Node.js and npm
+- MySQL
+- Git
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### Setup
 
-## License
+1. Clone the repository:
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
-# lunarium-genshin-companion
-A Genshin Impact companion website with character database and casual mini-games.
->>>>>>> 53eca21c29f3c753e3d1a7a1a0350c1f5b466c80
+   ```bash
+   git clone https://github.com/sleepygirlleen/lunarium-genshin-companion.git
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd lunarium-genshin-companion
+   ```
+
+3. Install PHP dependencies:
+
+   ```bash
+   composer install
+   ```
+
+4. Create your environment file:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+5. Generate the application key:
+
+   ```bash
+   php artisan key:generate
+   ```
+
+6. Configure your database credentials in the `.env` file.
+
+7. Run database migrations:
+
+   ```bash
+   php artisan migrate
+   ```
+
+8. Install frontend dependencies:
+
+   ```bash
+   npm install
+   ```
+
+9. Start the frontend development server:
+
+   ```bash
+   npm run dev
+   ```
+
+10. Start the Laravel development server:
+
+    ```bash
+    php artisan serve
+    ```
+
+Open `http://127.0.0.1:8000` in your browser.
+
+## 📌 Project Status
+
+Lunarium is currently under development. New features and improvements will be added progressively.
+
+## ⚠️ Disclaimer
+
+Lunarium is an unofficial, fan-made project and is not affiliated with, endorsed by, or associated with HoYoverse.
+
+Genshin Impact and all related characters, names, and assets belong to their respective owners. This project is created for educational and entertainment purposes.
+
+---
+
+Made with 🌙 by [sleepygirlleen](https://github.com/sleepygirlleen)
